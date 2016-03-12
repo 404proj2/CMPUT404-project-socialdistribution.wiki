@@ -1,1 +1,4 @@
-Tests for Author, GlobalAuthor, Local and Remote relationships (ex: adding/deleting friends, sending friend requests (following)) are found in authors/tests.py
+authors/tests.py
+Tests the following:
+- sets up users
+- test local and global relationships, which includes adding/deleting friends, and sending friend requests (following)
