@@ -4,3 +4,5 @@
 - https://docs.djangoproject.com/en/1.9/topics/db/models/ 2016-03-06
 - https://docs.djangoproject.com/en/1.9/topics/testing/overview/ 2016-03-09
 - http://stackoverflow.com/questions/771890/how-do-i-get-the-class-of-a-object-within-a-django-template 2016-03-11
+- https://docs.djangoproject.com/en/1.9/topics/testing/tools/ 2016-03-11
+- http://stackoverflow.com/questions/32960798/django-nodejs-ishoutjs-redis-integrityerror-unique-constraint-failed-auth-use 2016-03-11
