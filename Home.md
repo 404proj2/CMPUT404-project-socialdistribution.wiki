@@ -2,7 +2,7 @@ Welcome to the CMPUT404-project-socialdistribution wiki!
 
 Our deployed app is at: http://mighty-cliffs-82717.herokuapp.com
 
-**API DOCUMENTATION:**
+**API SPECIFICATION:**
 
 The following are URIs that can be used:
 
