@@ -62,8 +62,8 @@ The following are URIs that can be used:
 
 10- http://mighty-cliffs-82717.herokuapp.com/friends/{FRIEND_ID}/{FRIEND_ID}
     
-    Responds if the authors are friends or not
+   Responds if the authors are friends or not
     
-    Method: GET
+   Method: GET
 
 
