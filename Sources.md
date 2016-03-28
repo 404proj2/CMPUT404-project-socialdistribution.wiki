@@ -17,6 +17,11 @@ https://djangogirls.gitbooks.io/django-girls-tutorial-extensions/content/homewor
 
 http://tutorial.djangogirls.org/en/django_forms/index.html
 
+- Sending emails in Django. Accessed March 28, 2016
+
+http://ipasic.com/article/user-registration-and-email-confirmation-django/
+
+
 ##Github Activity
  Copyright (c) 2015 Casey Scarborough
 
