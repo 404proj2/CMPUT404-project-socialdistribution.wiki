@@ -21,6 +21,8 @@ http://tutorial.djangogirls.org/en/django_forms/index.html
 
 http://ipasic.com/article/user-registration-and-email-confirmation-django/
 
+http://stackoverflow.com/questions/13349573/how-to-change-a-django-querydict-to-python-dict 2016-03-29
+
 
 ##Github Activity
  Copyright (c) 2015 Casey Scarborough
