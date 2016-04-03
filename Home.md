@@ -36,7 +36,7 @@ The following are URIs that can be used:
    
    Method: POST
 
-6- http://mighty-cliffs-82717.herokuapp.com/api/author
+6- http://mighty-cliffs-82717.herokuapp.com/api/authors
    
    Retrieves list of all Authors
    
