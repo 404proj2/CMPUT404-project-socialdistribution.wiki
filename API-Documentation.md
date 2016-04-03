@@ -12,19 +12,12 @@ Responds with:
 
     {	
         "query":"friends",
-
         "authors":[
-
             "4dea975e-79c7-4b7c-b867-e8a3ef18df7e", #this is <author_1>
-
             "2d96fd81-9a55-4215-a412-2d0b185a22c5"	#this is <author_2>
-
         ],
-
         # boolean true or false
-
         "friends": true
-
     }
 
 
