@@ -250,9 +250,7 @@ Request:
             "github": "https://github.com/bob"
         },
         "comment":"Sick Olde English",
-        "contentType":"text/plain",
-        "published":"2015-03-09T13:07:04+00:00",
-        "id":"de305d54-75b4-431b-adb2-eb6b9e546013"
+        "contentType":"text/plain"
     }
 
 Returns:
